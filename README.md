@@ -17,7 +17,7 @@ Change a sentence there first. Then update the same meaning in [`index.html`](in
 5. Notes
 6. Contact
 
-Where Anna speaks about herself, Russian and Hebrew stay in the feminine (`сама`, `сосредоточена`, `בודקת`, `יודעת`, `מתמקדת`). Do not add employers, years, certifications, client names, or figures that are not already in the text.
+Where Anna speaks about herself, Russian and Hebrew stay in the feminine (`сама`, `уверена`, `בודקת`, `יודעת`, `בטוחה`, `שואפת`). English and Hebrew are written for their own readers, not as a word-for-word gloss of the Russian. Do not add employers, years, certifications, client names, or figures that are not already in the text.
 
 `css/site.css` is shared. It has colors, layout, and the aleph animation. It has no sentences. Hebrew layout uses logical properties (`margin-inline`, `padding-inline`) plus `dir="rtl"` on `he/index.html`. The language switcher is `dir="ltr"` on every page so it always reads EN / RU / עב.
 
